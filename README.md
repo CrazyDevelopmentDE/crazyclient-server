@@ -37,7 +37,7 @@ Nach dem Annehmen sehen alle mit CrazyClient deinen Server so, wenn er in ihrer 
 - Nimm nur Bilder, die du nutzen darfst.
 - Dein Design bleibt deins. Mit dem Einreichen erlaubst du uns, es in CrazyClient, auf unserer Website und in diesem Repo zu zeigen.
 - Nichts Beleidigendes, nichts ab 18, keine Werbung für Betrug.
-- Die Labels „Partner“ und „Offiziell“ neben dem Namen vergeben nur wir. Ein Feld `schild` in der `server.json` lehnen wir ab. Schreib so etwas auch nicht in dein Banner.
+- Ein eigenes Design macht deinen Server nicht zum Partner. Die Labels „Partner“ und „Offiziell“ vergeben nur wir. Ein Feld `schild` in der `server.json` lehnen wir ab. Schreib so etwas auch nicht in dein Banner.
 - Ein Pull Request ändert genau einen Server und sonst nichts.
 
 ## Abgelehnt?
