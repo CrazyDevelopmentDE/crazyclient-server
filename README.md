@@ -1,6 +1,6 @@
 # Dein Server in CrazyClient
 
-Gestalte, wie dein Minecraft-Server in der Serverliste von CrazyClient aussieht: eigene Farben, ein Banner und ein kurzes Schild. Das ist kostenlos und für jeden Server offen.
+Gestalte, wie dein Minecraft-Server in der Serverliste von CrazyClient aussieht: eigene Farben und ein Banner. Das ist kostenlos und für jeden Server offen.
 
 ## So geht es
 
@@ -13,8 +13,7 @@ Gestalte, wie dein Minecraft-Server in der Serverliste von CrazyClient aussieht:
   "name": "Mein Server",
   "adressen": ["play.beispiel.de", "beispiel.de"],
   "farbe": "#ffc93c",
-  "farbe2": "#7c3aed",
-  "schild": "Survival"
+  "farbe2": "#7c3aed"
 }
 ```
 
@@ -30,7 +29,6 @@ Nach dem Annehmen sehen alle mit CrazyClient deinen Server so, wenn er in ihrer 
 | `name` | Name des Servers, höchstens 40 Zeichen |
 | `adressen` | 1 bis 8 Adressen, unter denen man deinen Server erreicht. Einen anderen Port als 25565 hängst du mit Doppelpunkt an |
 | `farbe`, `farbe2` | Rand und Farbverlauf, in der Form `#rrggbb` |
-| `schild` | Kurzes Wort neben dem Namen, höchstens 16 Zeichen. Kann weg |
 | `banner.png` | PNG, am besten 610×72. Höchstens 1024×128 und 512 KB, mindestens viermal so breit wie hoch. Kann weg |
 
 ## Regeln
@@ -39,7 +37,7 @@ Nach dem Annehmen sehen alle mit CrazyClient deinen Server so, wenn er in ihrer 
 - Nimm nur Bilder, die du nutzen darfst.
 - Dein Design bleibt deins. Mit dem Einreichen erlaubst du uns, es in CrazyClient, auf unserer Website und in diesem Repo zu zeigen.
 - Nichts Beleidigendes, nichts ab 18, keine Werbung für Betrug.
-- Schilder wie „Partner“, „Offiziell“ oder „Team“ vergeben nur wir.
+- Ein Schild neben dem Namen, zum Beispiel „Partner“, vergeben nur wir. Ein Feld `schild` in der `server.json` lehnen wir ab.
 - Ein Pull Request ändert genau einen Server und sonst nichts.
 
 ## Abgelehnt?
