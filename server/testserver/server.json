@@ -2,6 +2,5 @@
   "name": "CrazyDevelopment Testserver",
   "adressen": ["node02.crazydevelopment.de"],
   "farbe": "#ff9e54",
-  "farbe2": "#7c3aed",
-  "schild": "Test"
+  "farbe2": "#6d28d9"
 }
